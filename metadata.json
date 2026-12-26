@@ -1,0 +1,6 @@
+{
+  "name": "Simz Tips",
+  "description": "Clean soccer scores, live match stats, league standings, and community match predictions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
